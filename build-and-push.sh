@@ -10,7 +10,7 @@ if [[ ! "$GO_PIPELINE_LABEL" =~ ^[A-Za-z0-9._-]+$ ]]; then
   exit 2
 fi
 
-registry="localhost:5000"
+registry="gocd.cg5labs.net"
 image="${registry}/gocd-utility:${GO_PIPELINE_LABEL}"
 build_context="$(pwd -P)/xen-templates/docker"
 script_directory="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)"
