@@ -37,4 +37,4 @@ buildctl --addr unix:///run/buildkit/buildkitd.sock build \
   --local "context=$build_context" \
   --local "dockerfile=$build_context" \
   --opt filename=Dockerfile \
-  --output "type=image,name=$image,${registry}/gocd-utility:latest,push=true"
+  --output "type=image,\"name=$image,${registry}/gocd-utility:latest\",push=true"
