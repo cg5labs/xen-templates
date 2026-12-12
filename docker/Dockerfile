@@ -5,7 +5,7 @@ ARG OPENTOFU_VERSION=1.13.11
 
 USER root
 
-RUN apk add --no-cache curl git openssh-client python3 py3-pip unzip
+RUN apk add --no-cache bash curl git openssh-client python3 py3-pip unzip
 
 # Download versioned binaries from their official OSS release pages and verify
 # the release-provided SHA256 checksums before installing them.
